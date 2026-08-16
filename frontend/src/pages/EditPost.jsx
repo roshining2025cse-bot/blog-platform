@@ -24,7 +24,7 @@ function EditPost() {
 
       try {
         const response = await fetch(
-          `http://localhost:5000/api/posts/${id}`
+          `https://blog-platform-vzf0.onrender.com/api/posts/${id}`
         );
 
         const data = await response.json();
@@ -61,7 +61,7 @@ function EditPost() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/posts/${id}`,
+        `https://blog-platform-vzf0.onrender.com/api/posts/${id}`,
         {
           method: "PUT",
           headers: {

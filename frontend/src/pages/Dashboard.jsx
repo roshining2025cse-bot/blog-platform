@@ -23,7 +23,7 @@ function Dashboard() {
 const fetchPosts = async () => {
   try {
     const response = await fetch(
-      "http://localhost:5000/api/posts"
+      "https://blog-platform-vzf0.onrender.com/api/posts"
     );
 
     const data = await response.json();
@@ -41,7 +41,7 @@ const fetchPosts = async () => {
     for (const post of data) {
       try {
         const commentResponse = await fetch(
-          `http://localhost:5000/api/comments/${post._id}`
+          `https://blog-platform-vzf0.onrender.com/api/comments/${post._id}`
         );
 
         const commentData = await commentResponse.json();
@@ -101,7 +101,7 @@ useEffect(() => {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/posts/${postId}/like`,
+        `https://blog-platform-vzf0.onrender.com/api/posts/${postId}/like`,
         {
           method: "POST",
           headers: {
@@ -162,7 +162,7 @@ const handleDelete = async (postId) => {
 
   try {
     const response = await fetch(
-      `http://localhost:5000/api/posts/${postId}`,
+      `https://blog-platform-vzf0.onrender.com/api/posts/${postId}`,
       {
         method: "DELETE",
         headers: {
@@ -206,7 +206,7 @@ const handleDelete = async (postId) => {
   const loadComments = async (postId) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/comments/${postId}`
+        `https://blog-platform-vzf0.onrender.com/api/comments/${postId}`
       );
 
       const data = await response.json();
@@ -269,7 +269,7 @@ const handleDelete = async (postId) => {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/comments/${postId}`,
+        `https://blog-platform-vzf0.onrender.com/api/comments/${postId}`,
         {
           method: "POST",
           headers: {
